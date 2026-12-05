@@ -1,0 +1,83 @@
+{
+  "schema": 1,
+  "name": "Aether Plugins",
+  "description": "Plugins do AetherMoments para exteraGram.",
+  "author": "@senzuafk",
+  "homepage": "https://github.com/senzuafk/aether-plugin-store",
+  "plugins": [
+    {
+      "id": "call_peek",
+      "name": "Call Peek",
+      "description": "See who is in a group call without joining it, with live updates.",
+      "author": "AetherMoments",
+      "version": "1.0.0",
+      "icon": "",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.5.3",
+      "requirements": "",
+      "file": "plugins/call_peek/call_peek.eaf",
+      "sha256": "c7ea6fa4c5cfa026ae206e8358b67ee57b94e11c04f3525a15e935446e85437c",
+      "size": 13845,
+      "updated_at": "2026-12-05T22:16:58Z"
+    },
+    {
+      "id": "forward_select_all",
+      "name": "Forward Select All",
+      "description": "Ao encaminhar, adiciona um checkbox no header para marcar/desmarcar todos os chats da pasta/aba visivel de uma vez. Diagnostico: .sellog / .selstate",
+      "author": "ටී𝒆𝒏𝒛𝒖",
+      "version": "1.7.2",
+      "icon": "",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.5.3",
+      "requirements": "",
+      "file": "plugins/forward_select_all/forward_select_all.eaf",
+      "sha256": "cf293f6f117a6b5866da57a4740b787599af3c28ef28e2f3ee55048f19b8cd5c",
+      "size": 17975,
+      "updated_at": "2026-12-05T22:16:58Z"
+    },
+    {
+      "id": "media_downloader",
+      "name": "Media Downloader",
+      "description": "Download media from Instagram, TikTok, YouTube, Reddit, Pinterest and Threads links.",
+      "author": "AetherMoments",
+      "version": "1.0.2",
+      "icon": "",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.5.3",
+      "requirements": "yt-dlp",
+      "file": "plugins/media_downloader/media_downloader.eaf",
+      "sha256": "a38b36a9e560409e1ae3dc0dc79e8540cffddc14ac9b8e63197a0ca60b67bca0",
+      "size": 26723,
+      "updated_at": "2026-12-05T22:16:58Z"
+    },
+    {
+      "id": "plugin_hub",
+      "name": "Plugin Hub",
+      "description": "Store and dashboard for the Aether plugins: browse the catalog, install updates and open each plugin's settings.",
+      "author": "AetherMoments",
+      "version": "1.1.0",
+      "icon": "",
+      "app_version": ">=12.5.1",
+      "sdk_version": ">=1.4.5.3",
+      "requirements": "",
+      "file": "plugins/plugin_hub/plugin_hub.eaf",
+      "sha256": "c80d4ce2cb9d0bb334fdd19885ec9c330911a6802471c52e03e774f80346092b",
+      "size": 6711,
+      "updated_at": "2026-12-05T22:17:17Z"
+    },
+    {
+      "id": "recent_chats",
+      "name": "Chats Recentes",
+      "description": "Full-screen recent chats screen and history in the native Nagram XF style: drawer shortcut, tabs with counters, native ActionBar search and a high chat limit — including private DMs.",
+      "author": "ටී𝒆𝒏𝒛𝒖",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
+      "app_version": ">=12.10.6",
+      "sdk_version": ">=1.4.3.3",
+      "file": "plugins/recent_chats/recent_chats.elyx",
+      "sha256": "f39138afd359e47b2616d3dfc5892b386897348c4e937cf2dc2bcd208efecf10",
+      "size": 35650,
+      "updated_at": "2026-12-05T22:16:58Z"
+    }
+  ]
+}
