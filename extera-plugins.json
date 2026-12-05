@@ -74,6 +74,9 @@
       "icon": "exteraPlugins/1",
       "app_version": ">=12.10.6",
       "sdk_version": ">=1.4.3.3",
+      "category": [
+        "tools"
+      ],
       "file": "plugins/recent_chats/recent_chats.elyx",
       "sha256": "f39138afd359e47b2616d3dfc5892b386897348c4e937cf2dc2bcd208efecf10",
       "size": 35650,
