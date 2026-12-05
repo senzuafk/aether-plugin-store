@@ -2,74 +2,74 @@
   "schema": 1,
   "name": "Aether Plugins",
   "description": "Plugins do AetherMoments para exteraGram.",
-  "author": "@senzuafk",
+  "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
   "homepage": "https://github.com/senzuafk/aether-plugin-store",
   "plugins": [
     {
       "id": "call_peek",
       "name": "Call Peek",
       "description": "See who is in a group call without joining it, with live updates.",
-      "author": "AetherMoments",
+      "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
       "version": "1.0.0",
-      "icon": "",
+      "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
       "sdk_version": ">=1.4.5.3",
       "requirements": "",
       "file": "plugins/call_peek/call_peek.eaf",
-      "sha256": "c7ea6fa4c5cfa026ae206e8358b67ee57b94e11c04f3525a15e935446e85437c",
-      "size": 13845,
-      "updated_at": "2026-12-05T22:16:58Z"
+      "sha256": "3237865cf3d85f0a81f57333beb3db29a216b251a8edfd571ef9cd030126936a",
+      "size": 13919,
+      "updated_at": "2026-12-05T22:31:32Z"
     },
     {
       "id": "forward_select_all",
       "name": "Forward Select All",
       "description": "Ao encaminhar, adiciona um checkbox no header para marcar/desmarcar todos os chats da pasta/aba visivel de uma vez. Diagnostico: .sellog / .selstate",
-      "author": "ටී𝒆𝒏𝒛𝒖",
-      "version": "1.7.2",
-      "icon": "",
+      "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
       "sdk_version": ">=1.4.5.3",
       "requirements": "",
       "file": "plugins/forward_select_all/forward_select_all.eaf",
-      "sha256": "cf293f6f117a6b5866da57a4740b787599af3c28ef28e2f3ee55048f19b8cd5c",
-      "size": 17975,
-      "updated_at": "2026-12-05T22:16:58Z"
+      "sha256": "204af1d998d1527f93c2d582a34c89a5b68024a43c0ead6c9a2225b334a9850f",
+      "size": 17993,
+      "updated_at": "2026-12-05T22:31:32Z"
     },
     {
       "id": "media_downloader",
       "name": "Media Downloader",
       "description": "Download media from Instagram, TikTok, YouTube, Reddit, Pinterest and Threads links.",
-      "author": "AetherMoments",
-      "version": "1.0.2",
-      "icon": "",
+      "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
       "sdk_version": ">=1.4.5.3",
       "requirements": "yt-dlp",
       "file": "plugins/media_downloader/media_downloader.eaf",
-      "sha256": "a38b36a9e560409e1ae3dc0dc79e8540cffddc14ac9b8e63197a0ca60b67bca0",
-      "size": 26723,
-      "updated_at": "2026-12-05T22:16:58Z"
+      "sha256": "7c3b8092f4babcf798d0babd3b0cc04688934920f8159c3a9bfedd2f33b3a133",
+      "size": 26805,
+      "updated_at": "2026-12-05T22:31:32Z"
     },
     {
       "id": "plugin_hub",
       "name": "Plugin Hub",
       "description": "Store and dashboard for the Aether plugins: browse the catalog, install updates and open each plugin's settings.",
-      "author": "AetherMoments",
-      "version": "1.1.0",
-      "icon": "",
+      "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
+      "version": "1.0.0",
+      "icon": "exteraPlugins/1",
       "app_version": ">=12.5.1",
       "sdk_version": ">=1.4.5.3",
       "requirements": "",
       "file": "plugins/plugin_hub/plugin_hub.eaf",
-      "sha256": "c80d4ce2cb9d0bb334fdd19885ec9c330911a6802471c52e03e774f80346092b",
-      "size": 6711,
-      "updated_at": "2026-12-05T22:17:17Z"
+      "sha256": "b419342281a254b45093e5e1eb3587e8e00118408a0491995910f10ae2266ac7",
+      "size": 6785,
+      "updated_at": "2026-12-05T22:31:32Z"
     },
     {
       "id": "recent_chats",
       "name": "Chats Recentes",
       "description": "Full-screen recent chats screen and history in the native Nagram XF style: drawer shortcut, tabs with counters, native ActionBar search and a high chat limit — including private DMs.",
-      "author": "ටී𝒆𝒏𝒛𝒖",
+      "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
       "version": "1.0.0",
       "icon": "exteraPlugins/1",
       "app_version": ">=12.10.6",
@@ -78,9 +78,9 @@
         "tools"
       ],
       "file": "plugins/recent_chats/recent_chats.elyx",
-      "sha256": "f39138afd359e47b2616d3dfc5892b386897348c4e937cf2dc2bcd208efecf10",
-      "size": 35650,
-      "updated_at": "2026-12-05T22:16:58Z"
+      "sha256": "491cc67bfa140d63510c370987594e5bda1c83245263f0a9c00bd2bff6d07821",
+      "size": 35662,
+      "updated_at": "2026-12-05T22:31:32Z"
     }
   ]
 }

@@ -27,7 +27,7 @@ REPOSITORY = {
     "schema": 1,
     "name": "Aether Plugins",
     "description": "Plugins do AetherMoments para exteraGram.",
-    "author": "@senzuafk",
+    "author": "ටී𝒆𝒏𝒛𝒖 - @senzuafk",
     "homepage": "https://github.com/senzuafk/aether-plugin-store",
 }
 
